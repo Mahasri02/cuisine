@@ -38,7 +38,7 @@ export function MenuItemCard({ item }: MenuItemCardProps) {
         <CardDescription className="text-sm flex-grow mb-2">{item.description}</CardDescription>
         <div className="flex justify-between items-center mt-auto">
           <p className="text-lg font-semibold text-primary">
-            ${item.price.toFixed(2)}
+            ₹{item.price.toFixed(2)}
           </p>
           <Button size="sm" asChild>
             <Link href="/order/confirmation">
