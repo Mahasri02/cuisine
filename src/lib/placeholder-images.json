@@ -13,18 +13,6 @@
       "imageHint": "indian restaurant"
     },
     {
-      "id": "restaurant_2_card",
-      "description": "A colorful array of Indian spices",
-      "imageUrl": "https://images.unsplash.com/photo-1599557422839-8eb7c538a72b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjBzcGljZXN8ZW58MHx8fHwxNzcyNTQ5ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "indian spices"
-    },
-    {
-      "id": "restaurant_2_hero",
-      "description": "Interior of a modern Indian restaurant",
-      "imageUrl": "https://images.unsplash.com/photo-1626902092592-232a550a2569?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxJbmRpYW4lMjByZXN0YXVyYW50fGVufDB8fHx8MTc3MjU0OTg0OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "indian restaurant"
-    },
-    {
       "id": "restaurant_3_card",
       "description": "A plate of delicious biryani",
       "imageUrl": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCaXJ5YW5pfGVufDB8fHx8MTc3MjU0OTg5MXww&ixlib=rb-4.1.0&q=80&w=1080",
@@ -73,6 +61,18 @@
       "imageHint": "indian restaurant"
     },
     {
+      "id": "restaurant_7_card",
+      "description": "A beautiful Indian Thali",
+      "imageUrl": "https://jheel.com.au/wp-content/uploads/2023/10/Indian-Thali.webp",
+      "imageHint": "indian thali"
+    },
+    {
+      "id": "restaurant_7_hero",
+      "description": "Elegant Indian restaurant decor",
+      "imageUrl": "https://images.unsplash.com/photo-1669043962012-a5b8496cd664?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbmRpYW4lMjByZXN0YXVyYW50fGVufDB8fHx8MTc2NjUyODA2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian restaurant"
+    },
+    {
       "id": "menu_curry",
       "description": "Chicken tikka masala in a bowl",
       "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGlja2VuJTIwdGlra2F8ZW58MHx8fHwxNzY2NTE2NzcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -101,18 +101,6 @@
       "description": "Close up of Vada Pav",
       "imageUrl": "https://images.unsplash.com/photo-1626628087596-a05cbf319c5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxQYXYlMjBCaGFqaXxlbnwwfHx8fDE3NzI1NTAzNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "vada pav"
-    },
-    {
-      "id": "menu_butter_chicken",
-      "description": "Rich and creamy butter chicken",
-      "imageUrl": "https://images.unsplash.com/photo-1565557623262-b27e252489a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCdXR0ZXIlMjBDaGlja2VufGVufDB8fHx8MTc3MjU1MDQ2OHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "butter chicken"
-    },
-    {
-      "id": "menu_dal_makhani",
-      "description": "A bowl of dal makhani",
-      "imageUrl": "https://images.unsplash.com/photo-1589647363594-8149113674e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxEYWwlMjBNYWtoYW5pfGVufDB8fHx8MTc3MjU1MDUwMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dal makhani"
     },
     {
       "id": "menu_fish_curry",
@@ -149,6 +137,18 @@
       "description": "A plate of idli sambar",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJnB2lNVTmdNvzMLHiHkcbvGlrffbOlbnidg&s",
       "imageHint": "idli sambar"
+    },
+    {
+      "id": "menu_tandoori_chicken",
+      "description": "A plate of tandoori chicken",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlmtijkrBEB-nExhB6D2wM1sm09hSGGOa3uA&s",
+      "imageHint": "tandoori chicken"
+    },
+    {
+      "id": "menu_paneer_tikka",
+      "description": "A fresh and healthy paneer tikka",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5tqpmSJmyUe2tvmg_0ADDgV0lYKCp_f1STi30rJwsI-IVMZoqF_h-hbqV-DqCSpyEGZB6WUeywZJyLoU5HVYZt2kO7Uu-uWrxn3ziw&s=10",
+      "imageHint": "paneer tikka"
     }
   ]
 }

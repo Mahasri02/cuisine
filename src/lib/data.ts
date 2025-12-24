@@ -25,10 +25,10 @@ export interface Menu {
 const restaurants: Restaurant[] = [
   { id: '1', name: 'Curry Palace', description: 'Rich and aromatic Indian curries.', cuisine: 'Indian', cardImageId: 'restaurant_6_card', heroImageId: 'restaurant_6_hero' },
   { id: '2', name: 'Mumbai Spice', description: 'Authentic flavors from the heart of Mumbai.', cuisine: 'Indian', cardImageId: 'restaurant_1_card', heroImageId: 'restaurant_1_hero' },
-  { id: '3', name: 'Delhi Darbar', description: 'A royal journey of classic Indian dishes.', cuisine: 'Indian', cardImageId: 'restaurant_2_card', heroImageId: 'restaurant_2_hero' },
   { id: '4', name: 'Goa\'s Coastal Grill', description: 'Sizzling seafood and coastal Indian specialties.', cuisine: 'Indian', cardImageId: 'restaurant_3_card', heroImageId: 'restaurant_3_hero' },
   { id: '5', name: 'Punjab Tadka', description: 'Hearty and rustic flavors of Punjabi cuisine.', cuisine: 'Indian', cardImageId: 'restaurant_4_card', heroImageId: 'restaurant_4_hero' },
   { id: '6', name: 'Chennai Express', description: 'Delicious and authentic South Indian food.', cuisine: 'Indian', cardImageId: 'restaurant_5_card', heroImageId: 'restaurant_5_hero' },
+  { id: '7', name: 'Indian Thali', description: 'A complete meal with a variety of Indian dishes.', cuisine: 'Indian', cardImageId: 'restaurant_7_card', heroImageId: 'restaurant_7_hero' },
 ];
 
 const menus: Menu[] = [
@@ -45,13 +45,6 @@ const menus: Menu[] = [
     items: [
       { id: '201', name: 'Pav Bhaji', description: 'Spicy mashed vegetable curry served with soft bread rolls.', price: 1120, imageId: 'menu_pav_bhaji' },
       { id: '202', name: 'Vada Pav', description: 'Deep-fried potato dumpling inside a bread bun.', price: 665, imageId: 'menu_vada_pav' },
-    ],
-  },
-  {
-    restaurantId: '3',
-    items: [
-      { id: '301', name: 'Butter Chicken', description: 'Tender chicken in a mildly spiced tomato sauce.', price: 1450, imageId: 'menu_butter_chicken' },
-      { id: '302', name: 'Dal Makhani', description: 'Creamy black lentils and kidney beans.', price: 995, imageId: 'menu_dal_makhani' },
     ],
   },
   {
@@ -75,6 +68,13 @@ const menus: Menu[] = [
       { id: '602', name: 'Idli Sambar', description: 'Steamed rice cakes with a lentil-based vegetable stew.', price: 75, imageId: 'menu_idli_sambar' },
     ],
   },
+  {
+    restaurantId: '7',
+    items: [
+      { id: '701', name: 'Tandoori Chicken', description: 'Chicken marinated in yogurt and spices, cooked in a tandoor.', price: 1200, imageId: 'menu_tandoori_chicken' },
+      { id: '702', name: 'Paneer Tikka', description: 'Cubes of paneer marinated in spices and grilled in a tandoor.', price: 950, imageId: 'menu_paneer_tikka' },
+    ],
+  }
 ];
 
 export function getRestaurants(): Restaurant[] {
