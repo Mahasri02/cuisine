@@ -1,3 +1,148 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "restaurant_1_card",
+      "description": "A delicious pizza on a wooden board",
+      "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpdGFsaWFuJTIwcGl6emF8ZW58MHx8fHwxNzY2NDc3NTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "italian pizza"
+    },
+    {
+      "id": "restaurant_1_hero",
+      "description": "Wide shot of a rustic Italian restaurant interior",
+      "imageUrl": "https://images.unsplash.com/photo-1447279506476-3faec8071eee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aXRhbGlhbiUyMHJlc3RhdXJhbnR8ZW58MHx8fHwxNzY2NDIyNjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "italian restaurant"
+    },
+    {
+      "id": "restaurant_2_card",
+      "description": "A colorful array of sushi rolls",
+      "imageUrl": "https://images.unsplash.com/photo-1736885978380-8d7d9f7d7880?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXNoaSUyMHZhcmlldHl8ZW58MHx8fHwxNzY2NTQ3ODkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi variety"
+    },
+    {
+      "id": "restaurant_2_hero",
+      "description": "Interior of a modern sushi bar",
+      "imageUrl": "https://images.unsplash.com/photo-1710963436908-bd64ba48fa63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdXNoaSUyMGJhcnxlbnwwfHx8fDE3NjY1MTEyNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi bar"
+    },
+    {
+      "id": "restaurant_3_card",
+      "description": "A plate of street-style tacos",
+      "imageUrl": "https://images.unsplash.com/photo-1673298343885-af23f0fae167?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZXhpY2FuJTIwdGFjb3N8ZW58MHx8fHwxNzY2NDc3NTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mexican tacos"
+    },
+    {
+      "id": "restaurant_3_hero",
+      "description": "A vibrant Mexican fiesta setting",
+      "imageUrl": "https://images.unsplash.com/photo-1726514734441-dde9eabd9208?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZXhpY2FuJTIwZWF0ZXJ5fGVufDB8fHx8MTc2NjUxMTI2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mexican eatery"
+    },
+    {
+      "id": "restaurant_4_card",
+      "description": "A juicy gourmet burger with fries",
+      "imageUrl": "https://images.unsplash.com/photo-1632898657999-ae6920976661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnb3VybWV0JTIwYnVyZ2VyfGVufDB8fHx8MTc2NjUwOTQyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet burger"
+    },
+    {
+      "id": "restaurant_4_hero",
+      "description": "A classic American diner interior",
+      "imageUrl": "https://images.unsplash.com/photo-1678712803863-6cd22f6b9dba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbWVyaWNhbiUyMGRpbmVyfGVufDB8fHx8MTc2NjUwNzI0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "american diner"
+    },
+    {
+      "id": "restaurant_5_card",
+      "description": "A fresh and healthy salad bowl",
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFsdGh5JTIwc2FsYWR8ZW58MHx8fHwxNzY2NDQ3NTQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy salad"
+    },
+    {
+      "id": "restaurant_5_hero",
+      "description": "A bright and airy cafe focused on healthy food",
+      "imageUrl": "https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoZWFsdGglMjBjYWZlfGVufDB8fHx8MTc2NjU0Nzg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health cafe"
+    },
+    {
+      "id": "restaurant_6_card",
+      "description": "A rich and spicy Indian curry",
+      "imageUrl": "https://images.unsplash.com/photo-1683533738338-19b9a22c6405?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpbmRpYW4lMjBjdXJyeXxlbnwwfHx8fDE3NjY0Nzc1ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian curry"
+    },
+    {
+      "id": "restaurant_6_hero",
+      "description": "Elegant Indian restaurant decor",
+      "imageUrl": "https://images.unsplash.com/photo-1669043962012-a5b8496cd664?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbmRpYW4lMjByZXN0YXVyYW50fGVufDB8fHx8MTc2NjUyODA2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian restaurant"
+    },
+    {
+      "id": "menu_pizza",
+      "description": "A slice of pepperoni pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1520201163981-8cc95007dd2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwaXp6YSUyMHNsaWNlfGVufDB8fHx8MTc2NjQ5MjczNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pizza slice"
+    },
+    {
+      "id": "menu_pasta",
+      "description": "A bowl of spaghetti bolognese",
+      "imageUrl": "https://images.unsplash.com/photo-1686565510178-52c69af8be37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzcGFnaGV0dGklMjBib3dsfGVufDB8fHx8MTc2NjU0Nzg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaghetti bowl"
+    },
+    {
+      "id": "menu_sushi",
+      "description": "A set of salmon nigiri",
+      "imageUrl": "https://images.unsplash.com/photo-1763093226729-b412ad2f309d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzYWxtb24lMjBuaWdpcml8ZW58MHx8fHwxNzY2NTQ3ODkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salmon nigiri"
+    },
+    {
+      "id": "menu_ramen",
+      "description": "A steaming bowl of ramen",
+      "imageUrl": "https://images.unsplash.com/photo-1627900440398-5db32dba8db1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmFtZW4lMjBib3dsfGVufDB8fHx8MTc2NjU0Nzg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ramen bowl"
+    },
+    {
+      "id": "menu_tacos",
+      "description": "Three carne asada tacos",
+      "imageUrl": "https://images.unsplash.com/photo-1619221882161-95135fca04e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiZWVmJTIwdGFjb3N8ZW58MHx8fHwxNzY2NTE2NzcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beef tacos"
+    },
+    {
+      "id": "menu_burrito",
+      "description": "A large burrito cut in half",
+      "imageUrl": "https://images.unsplash.com/photo-1711989874705-bb85dc205541?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaGlja2VuJTIwYnVycml0b3xlbnwwfHx8fDE3NjY1NDc4OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken burrito"
+    },
+    {
+      "id": "menu_burger",
+      "description": "A classic cheeseburger",
+      "imageUrl": "https://images.unsplash.com/photo-1667329829058-ac191ba4a905?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGVlc2VidXJnZXJ8ZW58MHx8fHwxNzY2NTQ3ODkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheeseburger"
+    },
+    {
+      "id": "menu_hotdog",
+      "description": "A classic hot dog with mustard",
+      "imageUrl": "https://images.unsplash.com/photo-1691441693746-837d4e493847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjbGFzc2ljJTIwaG90ZG9nfGVufDB8fHx8MTc2NjUwOTQyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classic hotdog"
+    },
+    {
+      "id": "menu_salad",
+      "description": "A quinoa salad with vegetables",
+      "imageUrl": "https://images.unsplash.com/photo-1623428187425-873f16e10554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxxdWlub2ElMjBzYWxhZHxlbnwwfHx8fDE3NjY1MTE3NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quinoa salad"
+    },
+    {
+      "id": "menu_smoothie",
+      "description": "A green smoothie in a glass",
+      "imageUrl": "https://images.unsplash.com/photo-1591089398845-0dbbbdba1f75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmVlbiUyMHNtb290aGllfGVufDB8fHx8MTc2NjUyNzU1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green smoothie"
+    },
+    {
+      "id": "menu_curry",
+      "description": "Chicken tikka masala in a bowl",
+      "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGlja2VuJTIwdGlra2F8ZW58MHx8fHwxNzY2NTE2NzcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken tikka"
+    },
+    {
+      "id": "menu_naan",
+      "description": "Freshly baked naan bread",
+      "imageUrl": "https://images.unsplash.com/photo-1690915475862-336b65f571a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxuYWFuJTIwYnJlYWR8ZW58MHx8fHwxNzY2NTA1ODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "naan bread"
+    }
+  ]
 }
