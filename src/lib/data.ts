@@ -71,7 +71,7 @@ const menus: Menu[] = [
   {
     restaurantId: '6',
     items: [
-      { id: '601', name: 'Masala Dosa', description: 'Crispy crepe with a spicy potato filling.', price: 830, imageId: 'menu_masala_dosa' },
+      { id: '601', name: 'Masala Dosa', description: 'Crispy crepe with a spicy potato filling.', price: 150, imageId: 'menu_masala_dosa' },
       { id: '602', name: 'Idli Sambar', description: 'Steamed rice cakes with a lentil-based vegetable stew.', price: 620, imageId: 'menu_idli_sambar' },
     ],
   },
