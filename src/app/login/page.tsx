@@ -11,6 +11,17 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
 export default function LoginPage() {
+  const loginAction = async (formData: FormData) => {
+    "use server";
+    console.log("Email:", formData.get("email"));
+    console.log("Logging in...");
+  };
+
+  const loginWithGoogleAction = async () => {
+    "use server";
+    console.log("Logging in with Google...");
+  };
+
   return (
     <div className="flex items-center justify-center py-12">
       <Card className="w-full max-w-sm mx-auto">
@@ -21,11 +32,12 @@ export default function LoginPage() {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <div className="grid gap-4">
+          <form action={loginAction} className="grid gap-4">
             <div className="grid gap-2">
               <Label htmlFor="email">Email</Label>
               <Input
                 id="email"
+                name="email"
                 type="email"
                 placeholder="m@example.com"
                 required
@@ -38,15 +50,17 @@ export default function LoginPage() {
                   Forgot your password?
                 </Link>
               </div>
-              <Input id="password" type="password" required />
+              <Input id="password" name="password" type="password" required />
             </div>
             <Button type="submit" className="w-full">
               Login
             </Button>
-            <Button variant="outline" className="w-full">
+          </form>
+          <form action={loginWithGoogleAction} className="grid gap-4 mt-4">
+            <Button variant="outline" className="w-full" type="submit">
               Login with Google
             </Button>
-          </div>
+          </form>
           <div className="mt-4 text-center text-sm">
             Don&apos;t have an account?{" "}
             <Link href="/register" className="underline">
