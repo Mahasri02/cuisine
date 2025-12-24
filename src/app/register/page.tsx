@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { redirect } from "next/navigation";
 
 export default function RegisterPage() {
   const signupAction = async (formData: FormData) => {
@@ -17,11 +18,13 @@ export default function RegisterPage() {
     console.log("Last Name:", formData.get("last-name"));
     console.log("Email:", formData.get("email"));
     console.log("Creating account...");
+    redirect("/");
   };
 
   const signupWithGoogleAction = async () => {
     "use server";
     console.log("Signing up with Google...");
+    redirect("/");
   };
 
   return (
