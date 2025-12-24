@@ -18,13 +18,13 @@ export default function RegisterPage() {
     console.log("Last Name:", formData.get("last-name"));
     console.log("Email:", formData.get("email"));
     console.log("Creating account...");
-    redirect("/");
+    redirect("/?loggedin=true");
   };
 
   const signupWithGoogleAction = async () => {
     "use server";
     console.log("Signing up with Google...");
-    redirect("/");
+    redirect("/?loggedin=true");
   };
 
   return (

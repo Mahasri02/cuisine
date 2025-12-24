@@ -16,13 +16,15 @@ export default function LoginPage() {
     "use server";
     console.log("Email:", formData.get("email"));
     console.log("Logging in...");
-    redirect("/");
+    // In a real app, you'd set a session cookie here.
+    // For now, we'll redirect with a query param that the client can use.
+    redirect("/?loggedin=true");
   };
 
   const loginWithGoogleAction = async () => {
     "use server";
     console.log("Logging in with Google...");
-    redirect("/");
+    redirect("/?loggedin=true");
   };
 
   return (
